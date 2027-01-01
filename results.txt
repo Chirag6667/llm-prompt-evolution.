@@ -1,0 +1,4 @@
+Practice best: 27/50 (generation 3 onwards)
+Test: original 24/50, evolved 25/50 (no meaningful gain)
+Next: "write all three box counts" test, same 50 puzzles (seed=1)
+Note: reply cap num_predict=1500 is a new setting, so rerun the original too
